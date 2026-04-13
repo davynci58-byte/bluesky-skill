@@ -1,0 +1,27 @@
+{
+  "name": "bluesky",
+  "version": "1.0.0",
+  "description": "Comprehensive Bluesky CLI tool and MCP server for AI agents",
+  "main": "bluesky-cli.py",
+  "scripts": {
+    "start": "python bluesky-cli.py interactive",
+    "mcp": "python mcp_server.py"
+  },
+  "keywords": [
+    "bluesky",
+    "social",
+    "cli",
+    "mcp",
+    "ai-agent"
+  ],
+  "author": "OpenClaw Community",
+  "license": "MIT",
+  "dependencies": {
+    "atproto": "^0.0.0",
+    "mcp": "^0.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/bluesky-skill"
+  }
+}
